@@ -1,0 +1,257 @@
+Name,Index,CompoundName,CIP,Sector,Types
+C001,1,"L-Alanine",S,"Biochemistry",NH2|COOH|CH3|H
+C002,2,"D-Alanine",R,"Microbiology",NH2|COOH|CH3|H
+C003,3,"L-Phenylalanine",S,"Food / Pharmaceuticals",NH2|COOH|Ph|H
+C004,4,"L-DOPA",S,"Neurology",NH2|COOH|Ph|H
+C005,5,"D-Serine",R,"Neuroscience",NH2|COOH|CH2OH|H
+C006,6,"L-Glutamine",S,"Clinical Nutrition",NH2|COOH|C|H
+C007,7,"L-Cysteine",R,"Food / Pharmaceuticals",NH2|CH2SH|COOH|H
+C008,8,"L-Tyrosine",S,"Endocrinology",NH2|COOH|Ph|H
+C009,9,"L-Tryptophan",S,"Neuroscience / Nutrition",NH2|COOH|Ph|H
+C010,10,"L-Leucine",S,"Sports Science",NH2|COOH|C|H
+C011,11,"D-Glucose",R,"Biochemistry / Food",OH|CHO|CH2OH|H
+C012,12,"L-Glucose",S,"Research",OH|CHO|CH2OH|H
+C013,13,"D-Fructose",S,"Food Industry",OH|CHO|CH2OH|H
+C014,14,"L-Fucose",R,"Immunology",OH|CHO|CH2OH|H
+C015,15,"D-Ribose",R,"Molecular Biology",OH|CHO|CH2OH|H
+C016,16,"L-Arabinose",S,"Microbiology",OH|CHO|CH2OH|H
+C017,17,"D-Mannose",R,"Medicine",OH|CHO|CH2OH|H
+C018,18,"D-Galactose",R,"Paediatric Nutrition",OH|CHO|CH2OH|H
+C019,19,"(S)-Ibuprofen",S,"Anti-Inflammatory",COOH|Ph|CH3|H
+C020,20,"(S)-Naproxen",S,"Anti-Inflammatory",COOH|Ph|CH3|H
+C021,21,"(R;R)-Tartaric acid",R,"Food / Winemaking",OH|COOH|C|H
+C022,22,"(R)-Atenolol",R,"Cardiology",NH2|COOH|CH3|H
+C023,23,"(S)-Omeprazole",S,"Gastroenterology",OCH3|Ph|CH3|H
+C024,24,"(+)-Camphor",R,"Fragrance / Medicine",CHO|C|CH3|H
+C025,25,"(−)-Menthol",R,"Flavour / Analgesia",OH|C|CH3|H
+C026,26,"L-Ascorbic Acid",R,"Nutrition / Antioxidant",OH|COOH|C|H
+C027,27,"D-Pantothenic Acid",R,"Metabolism",OH|COOH|C|H
+C028,28,"(+)-Carvone",R,"Flavour",CHO|C|CH3|H
+C029,29,"(−)-Carvone",S,"Flavour",CHO|C|CH3|H
+C030,30,"(+)-Limonene",R,"Fragrance / Food",CCH|C|CH3|H
+C031,31,"(−)-Limonene",S,"Fragrance / Food",CCH|C|CH3|H
+C032,32,"(2S;5R;6R)-Amoxicillin",S,"Antibiotic",OCH3|Ph|CH3|H
+C033,33,"D-Penicillamine",S,"Rheumatology",OH|CHO|CH2OH|H
+C034,34,"L-Cycloserine",R,"Tuberculosis",NH2|COOH|CH2OH|H
+C035,35,"(S;S)-Adrenaline",R,"Cardiology / Emergency Medicine",Cl|Et|CH3|H
+C036,36,"17β-Estradiol",S,"Endocrinology",Cl|Et|CH3|H
+C037,37,"(R)-Testosterone",R,"Andrology",OH|Ph|COOH|H
+C038,38,"(R)-Muscone",R,"Fragrance",CCH|C|CH3|H
+C039,39,"(−)-α-Pinene",S,"Fragrance / Forestry",CCH|C|CH3|H
+C040,40,"(S)-Linalool",S,"Fragrance / Aromatherapy",OH|C|CH3|H
+C041,41,"Aspartame",S,"Food Sweetener",NH2|COOH|C|H
+C042,42,"(R)-Pantolactone",R,"Pharmaceuticals",COOH|Ph|CH3|H
+C043,43,"(−)-Quinine",S,"Antimalarial",NH2|COOH|CH3|H
+C044,44,"(+)-Catechin",R,"Nutrition / Antioxidant",NH2|COOH|CH3|H
+C045,45,"L-Proline",S,"Biochemistry",NH2|COOH|C|H
+C046,46,"L-Hydroxyproline",S,"Medicine / Nutrition",NH2|COOH|C|H
+C047,47,"β-Alanine",S,"Sports Science",NH2|COOH|CH3|H
+C048,48,"D-Aspartic Acid",R,"Neuroscience / Endocrinology",NH2|COOH|C|H
+C049,49,"L-Glutamic Acid",S,"Food / Neuroscience",NH2|COOH|C|H
+C050,50,"(+)-α-Tocopherol",R,"Nutrition / Antioxidant",OH|CHO|CH2OH|H
+C051,51,"D-Biotin",S,"Nutrition",NH2|CH2SH|COOH|H
+C052,52,"Folic Acid (L)",S,"Haematology / Embryology",OH|COOH|C|H
+C053,53,"(S)-Propylene oxide",S,"Polymer Chemistry",CCH|C|CH3|H
+C054,54,"(R)-Mandelic Acid",R,"Pharmaceutical Intermediates",OH|Ph|COOH|H
+C055,55,"(R)-Lactic Acid",R,"Food / Biotechnology",OH|COOH|CH3|H
+C056,56,"(S)-Malic Acid",S,"Food",OH|COOH|C|H
+C057,57,"(−)-Epigallocatechin gallate",R,"Oncology / Nutrition",NH2|COOH|CH2OH|H
+C058,58,"(+)-Taxol (Paclitaxel)",R,"Oncology",Br|Et|CH3|H
+C059,59,"(−)-Artemisinin",R,"Antimalarial",COOH|Ph|CH3|H
+C060,60,"Resveratrol (trans)",S,"Cardiology / Oncology",NH2|COOH|Ph|H
+C061,61,"(+)-Biotin",S,"Nutrition",Cl|Et|CH3|H
+C062,62,"(7R;8S)-Disparlure",R,"Pest Control",NH2|COOH|Ph|H
+C063,63,"(R)-Frontalin",R,"Forestry",COOH|Ph|CH3|H
+C064,64,"L-Thyroxine (T4)",S,"Endocrinology",NH2|COOH|CH2OH|H
+C065,65,"(R)-Panthenol",R,"Cosmetics / Medicine",NH2|COOH|C|H
+C066,66,"Coenzyme B12 (adenosylcobalamin)",R,"Metabolism",OH|Ph|CH3|H
+C067,67,"(S)-Cetirizine",R,"Allergy / Antihistamine",CHO|C|CH3|H
+C068,68,"(S)-Salbutamol",S,"Respiratory",OH|C|CH3|H
+C069,69,"(S)-Fluoxetine",S,"Psychiatry",NH2|COOH|CH3|H
+C070,70,"Esomeprazole",S,"Gastroenterology",NH2|COOH|CH2OH|H
+C071,71,"(R)-BINAP",R,"Asymmetric Catalysis",OH|Ph|CH3|H
+C072,72,"(S)-BINAP",S,"Asymmetric Catalysis",OH|COOH|C|H
+C073,73,"D-(−)-Tartaric Acid",R,"Food / Resolution",OH|COOH|C|H
+C074,74,"L-(+)-Tartaric Acid",S,"Food / Resolution",OH|COOH|C|H
+C075,75,"(S)-Mandelic Acid",S,"Pharmaceutical Intermediates",OH|Ph|COOH|H
+C076,76,"L-Methionine",S,"Biochemistry",NH2|COOH|C|H
+C077,77,"L-Valine",S,"Biochemistry / Nutrition",NH2|COOH|C|H
+C078,78,"L-Isoleucine",S,"Sports Science",NH2|COOH|C|H
+C079,79,"L-Threonine",S,"Animal Nutrition",NH2|COOH|CH2OH|H
+C080,80,"L-Histidine",S,"Medicine",NH2|COOH|C|H
+C081,81,"L-Arginine",S,"Cardiovascular",NH2|COOH|C|H
+C082,82,"L-Asparagine",S,"Biochemistry",COOH|Ph|CH3|H
+C083,83,"L-Lysine",S,"Animal Nutrition",NH2|COOH|C|H
+C084,84,"(S)-Metolachlor",S,"Agriculture",NH2|COOH|CH3|H
+C085,85,"(R)-Metalaxyl",R,"Agriculture",COOH|Ph|CH3|H
+C086,86,"(+)-Usnic Acid",R,"Antibiotics / Cosmetics",OH|COOH|C|H
+C087,87,"(−)-Borneol",R,"Fragrance / TCM",OH|C|CH3|H
+C088,88,"β-Estradiol",S,"Endocrinology / Contraception",OH|COOH|C|H
+C089,89,"(S)-Cortisol",S,"Immunology / Stress Physiology",OH|COOH|CH3|H
+C090,90,"L-Progesterone",S,"Reproduction / Contraception",CCH|C|CH3|H
+C091,91,"(R)-Aldosterone",R,"Cardiology / Nephrology",NH2|CH2SH|COOH|H
+C092,92,"(2S;5R;6R)-Ampicillin",S,"Antibiotics",CHO|C|CH3|H
+C093,93,"L-Vancomycin",S,"Antibiotics / MRSA treatment",OH|Ph|CH3|H
+C094,94,"(S)-Levofloxacin",S,"Antibiotics",NH2|COOH|Ph|H
+C095,95,"(1R;2S)-Chloramphenicol",R,"Antibiotics / Ophthalmology",CHO|C|CH3|H
+C096,96,"(6R;7R)-Cephalexin",R,"Antibiotics",OH|CHO|CH2OH|H
+C097,97,"(S)-Metoprolol",S,"Cardiology / Hypertension",NH2|COOH|C|H
+C098,98,"(S;S)-Atenolol",S,"Cardiology / Hypertension",COOH|Ph|CH3|H
+C099,99,"(S)-Amlodipine",S,"Cardiology / Hypertension",OH|C|CH3|H
+C100,100,"(R;R)-Formoterol",R,"Pulmonology / Asthma",NH2|COOH|CH3|H
+C101,101,"(1S;2R)-Oseltamivir",S,"Antivirals / Influenza",OH|CHO|CH2OH|H
+C102,102,"(1R;4S)-Abacavir",S,"Antivirals / HIV",NH2|COOH|Ph|H
+C103,103,"L-Stavudine (d4T)",R,"Antivirals / HIV",OH|COOH|CH3|H
+C104,104,"(8S;9R)-Quinine",S,"Antimalarials / Cardiac Arrhythmia",CHO|C|CH3|H
+C105,105,"L-Ivermectin",S,"Antiparasitics",CCH|C|CH3|H
+C106,106,"(S)-Citalopram (Escitalopram)",S,"Psychiatry / SSRI Antidepressant",OH|C|CH3|H
+C107,107,"(S)-Pioglitazone",S,"Endocrinology / Type 2 Diabetes",NH2|COOH|CH3|H
+C108,108,"(1R;2S;5R)-Menthol",R,"Flavour / Pharmaceuticals / Cooling",OH|C|CH3|H
+C109,109,"(1S;2R;4S)-Camphor",S,"Pharmaceuticals / Flavour / Preservation",CHO|C|CH3|H
+C110,110,"(R)-(+)-α-Pinene",R,"Fragrance / Biofuel Precursor",CCH|C|CH3|H
+C111,111,"(R)-Coniine",R,"Toxicology / Neuropharmacology",Br|Et|CH3|H
+C112,112,"L-Ascorbic Acid (Vitamin C)",R,"Nutrition / Antioxidant / Pharmaceuticals",OH|COOH|C|H
+C113,113,"(R)-α-Tocopherol (Vitamin E)",R,"Nutrition / Antioxidant",NH2|COOH|Ph|H
+C114,114,"(S)-Pantothenic Acid (Vitamin B5)",R,"Nutrition / Coenzyme A Precursor",OH|COOH|C|H
+C115,115,"(R)-Metolachlor",R,"Agrochemicals / Herbicides",OCH3|Ph|CH3|H
+C116,116,"(S)-Pyrethrin I",R,"Insecticides / Agriculture",OH|COOH|CH3|H
+C117,117,"(2R;3R)-Paclobutrazol",R,"Plant Growth Regulators",F|Cl|Br|H
+C118,118,"(R)-BINOL",R,"Asymmetric Catalysis",CCH|C|CH3|H
+C119,119,"(S)-Proline",S,"Organocatalysis / Biochemistry",NH2|COOH|C|H
+C120,120,"(R;R)-TADDOL",R,"Asymmetric Synthesis / Catalysis",F|Cl|Br|H
+C121,121,"(4R;6S)-Ipsenol",R,"Forest Ecology / Pest Management",OH|C|CH3|H
+C122,122,"(S;S)-EDDS",S,"Green Chemistry / Chelation",NH2|COOH|C|H
+C123,123,"(−)-Menthone",S,"Fragrance / Flavour",CCH|C|CH3|H
+C124,124,"(1S;5R)-α-Terpineol",R,"Fragrance / Disinfectant",OH|C|CH3|H
+C125,125,"(−)-Shikimic Acid",R,"Biochemistry / Pharmaceutical Intermediates",OH|COOH|C|H
+C126,126,"L-(-)-Lactic Acid",S,"Food / Bioplastics / Biochemistry",OH|COOH|CH3|H
+C127,127,"(R)-(+)-Lactic Acid",R,"Biochemistry / Forensics / Probiotic Science",OH|COOH|CH3|H
+C128,128,"(S)-Omeprazole (Esomeprazole)",S,"Gastroenterology / PPI",OH|CHO|CH2OH|H
+C129,129,"(R)-Cetirizine (Levocetirizine)",R,"Antihistamines / Allergy",OH|CHO|CH2OH|H
+C130,130,"(S)-Lansoprazole (Dexlansoprazole)",S,"Gastroenterology / PPI",COOH|Ph|CH3|H
+C131,131,"(R)-Bicalutamide",R,"Oncology / Androgen Receptor Antagonist",Br|Et|CH3|H
+C132,132,"(S)-Montelukast",S,"Pulmonology / Asthma / Allergic Rhinitis",OH|COOH|CH3|H
+C133,133,"(S)-Sorafenib",S,"Oncology / Kinase Inhibitors",F|Cl|Br|H
+C134,134,"(R)-Rosiglitazone",R,"Endocrinology / Type 2 Diabetes",OH|COOH|CH3|H
+C135,135,"(−)-Muscarine",S,"Toxicology / Pharmacology Reference Compound",CCH|C|CH3|H
+C136,136,"(2R;3R)-Tartaric Acid",R,"Food Chemistry / Wine / Pharmaceuticals",OH|COOH|C|H
+C137,137,"(S)-Propranolol",S,"Cardiology / Hypertension / Stage Fright",Br|Et|CH3|H
+C138,138,"(R)-Fluoxetine",R,"Psychiatry / SSRI",OH|COOH|C|H
+C139,139,"(2R;3S)-Taxol intermediate",R,"Oncology / Microtubule Stabilisers",NH2|COOH|CH3|H
+C140,140,"(S)-Levetiracetam",S,"Neurology / Antiepileptic",NH2|COOH|CH3|H
+C141,141,"(R)-Baclofen",R,"Neurology / Spasticity",CCH|C|CH3|H
+C142,142,"(S;S;S;S)-Phalloidin",S,"Cell Biology Research Tools",CHO|C|CH3|H
+C143,143,"(2S;4R)-Hydroxyproline",S,"Collagen Biology / Tissue Engineering",NH2|COOH|C|H
+C144,144,"(R)-α-Methyldopa",R,"Cardiology / Pregnancy Hypertension",NH2|COOH|Ph|H
+C145,145,"(S)-Zopiclone (Eszopiclone)",S,"Psychiatry / Insomnia",OH|COOH|CH3|H
+C146,146,"(1R;2S;5R)-Artemether",S,"Antimalarials",NH2|CH2SH|COOH|H
+C147,147,"(2S;3S)-Epothilone B",S,"Oncology / Microtubule Stabilisers",NH2|COOH|CH3|H
+C148,148,"(3R;5S)-Atorvastatin",R,"Cardiology / Cholesterol",OH|Ph|COOH|H
+C149,149,"(1R;2R)-Efavirenz",S,"Antivirals / HIV",NH2|COOH|C|H
+C150,150,"(2R;3R;4R;5R)-Ribavirin",S,"Antivirals / Hepatitis",Br|Et|CH3|H
+C151,151,"(S)-Pregabalin",S,"Neurology / Pain / Anxiety",NH2|COOH|CH2OH|H
+C152,152,"(2R;3R)-Ezetimibe",S,"Cardiology / Cholesterol Absorption",CCH|C|CH3|H
+C153,153,"(8R;9S;14S)-DHEA",S,"Endocrinology / Anti-Ageing Research",NH2|COOH|CH2OH|H
+C154,154,"(2α;3β)-Diosgenin",S,"Steroid Precursor / Contraception Raw Material",NH2|CH2SH|COOH|H
+C155,155,"(1S;3aS)-Calcitriol (Vitamin D3 active form)",S,"Endocrinology / Bone Biology",COOH|Ph|CH3|H
+C156,156,"D-Leucine",R,"Peptide Chemistry / Taste Research",NH2|COOH|C|H
+C157,157,"D-Aspartame precursor (L-Asp/L-Phe)",S,"Food Science / Sweeteners",NH2|COOH|C|H
+C158,158,"L-Ornithine",S,"Urea Cycle / Sports Nutrition",CCH|C|CH3|H
+C159,159,"L-Carnitine",R,"Metabolism / Sports Nutrition",Cl|Et|CH3|H
+C160,160,"L-Citrulline",S,"Sports Nutrition / Cardiovascular",OH|Ph|COOH|H
+C161,161,"(R)-Naringenin",S,"Food Science / Nutraceuticals",NH2|COOH|Ph|H
+C162,162,"(R)-Gossypol",R,"Male Contraception Research / Oncology",OCH3|Ph|CH3|H
+C163,163,"(S)-Sinigrin (allyl glucosinolate)",S,"Food Chemistry / Crucifer Biology",OH|CHO|CH2OH|H
+C164,164,"(−)-Epigallocatechin gallate (EGCG)",R,"Nutrition / Antioxidant / Cancer Research",OH|CHO|CH2OH|H
+C165,165,"(1S)-1-Octen-3-ol",S,"Fragrance / Mycology",CCH|C|CH3|H
+C166,166,"(R;S)-Sulforaphane",R,"Nutraceuticals / Cancer Prevention",Cl|Et|CH3|H
+C167,167,"(1S;2R)-Permethrin",S,"Insecticides / Military / Public Health",OH|Ph|CH3|H
+C168,168,"(R)-Fenvalerate",S,"Insecticides / Agriculture",NH2|COOH|CH2OH|H
+C169,169,"(R)-Mecoprop (MCPP)",R,"Herbicides / Lawn Care",Br|Et|CH3|H
+C170,170,"(P)-BINAP",R,"Asymmetric Catalysis / Industrial Chemistry",OH|Ph|COOH|H
+C171,171,"(R;R)-DIPAMP",R,"Asymmetric Catalysis / L-DOPA Synthesis",NH2|COOH|Ph|H
+C172,172,"(+)-Sharpless Tartrate Catalyst",R,"Asymmetric Catalysis / Epoxidation",NH2|COOH|Ph|H
+C173,173,"Λ-[Co(en)₃]³⁺ (Werner Complex)",S,"Coordination Chemistry / Reference Compound",COOH|Ph|CH3|H
+C174,174,"Δ-[Co(en)₃]³⁺ (Werner Complex)",S,"Coordination Chemistry",NH2|CH2SH|COOH|H
+C175,175,"(1R;2R)-Oxaliplatin",R,"Oncology / Colorectal Cancer",Cl|Et|CH3|H
+C176,176,"(R)-BINAP-Ru(II) Complex",R,"Asymmetric Hydrogenation / Industrial Catalysis",OH|C|CH3|H
+C177,177,"Haemoglobin Fe(II) Centre",S,"Biochemistry / Oxygen Transport",OH|Ph|COOH|H
+C178,178,"Carbonic Anhydrase Zn(II)",S,"Biochemistry / Respiratory Physiology",CHO|C|CH3|H
+C179,179,"Chlorophyll Mg(II) Centre",S,"Photosynthesis / Solar Energy",Cl|Et|CH3|H
+C180,180,"(R)-2-Bromobutane",R,"Organic Chemistry / SN2 Substrate",Br|Et|CH3|H
+C181,181,"(S)-2-Chlorobutane",S,"Organic Chemistry / SN2 Teaching Compound",Cl|Et|CH3|H
+C182,182,"(R)-2-Methyl-1-butanol",R,"Flavour / Fermentation",OH|C|CH3|H
+C183,183,"(S)-Phenylethylamine",S,"Chiral Resolution / Pharmaceutical Intermediate",F|Cl|Br|H
+C184,184,"(R)-Cysteine",R,"Biochemistry / Hair / Pharmaceuticals",NH2|CH2SH|COOH|H
+C185,185,"(S)-Phenylalanine (Ph branch)",S,"Biochemistry / Nutrition / Sweeteners",NH2|COOH|Ph|H
+C186,186,"(R)-Mandelic acid (SH-bearing analogue)",R,"Chelation / Pharmaceutical Intermediate",OH|Ph|COOH|H
+C187,187,"(S)-Bromochlorofluoromethane",S,"Chemical Education / CIP Nomenclature",Br|Cl|F|H
+C188,188,"(R)-Linalool",R,"Fragrance",OH|CCH|CH3|H
+C189,189,"(R)-(+)-Limonene",R,"Citrus / Green Solvent",CCH|C|CH3|H
+C190,190,"(S)-(−)-Limonene",S,"Pine / Turpentine",CCH|C|CH3|H
+C191,191,"(R)-(−)-Carvone",R,"Flavour",CHO|C|CH3|H
+C192,192,"(S)-(+)-Carvone",S,"Culinary Spice",CHO|C|CH3|H
+C193,193,"L-(+)-Lactic Acid",S,"Metabolism / Food",OH|COOH|CH3|H
+C194,194,"D-(−)-Lactic Acid",R,"Biopolymers",OH|COOH|CH3|H
+C195,195,"L-(−)-Malic Acid",S,"Fruit Chemistry",OH|COOH|C|H
+C196,196,"D-(+)-Malic Acid",R,"Stereochemistry",OH|COOH|C|H
+C197,197,"(R)-Citronellol",R,"Perfumery",OH|C|CH3|H
+C198,198,"(S)-Citronellol",S,"Perfumery",OH|C|CH3|H
+C199,199,"(R)-(+)-Citronellal",R,"Fragrance",CHO|C|CH3|H
+C200,200,"(S)-(−)-Citronellal",S,"Fragrance",CHO|C|CH3|H
+C201,201,"(R)-2-Butanol",R,"Organic Chemistry 101",OH|Et|CH3|H
+C202,202,"(S)-2-Butanol",S,"Organic Chemistry 101",OH|Et|CH3|H
+C203,203,"(R)-2-Chlorobutane",R,"SN2 Kinetics",Cl|Et|CH3|H
+C204,204,"(S)-2-Bromobutane",S,"SN2 Kinetics",Br|Et|CH3|H
+C205,205,"(R)-1-Phenylethanol",R,"Asymmetric Catalysis",OH|Ph|CH3|H
+C206,206,"(S)-1-Phenylethanol",S,"Fragrance / Catalysis",OH|Ph|CH3|H
+C207,207,"(R)-(−)-Mandelic Acid",R,"Chiral Resolution",OH|COOH|Ph|H
+C208,208,"(S)-(+)-Mandelic Acid",S,"Chiral Resolution",OH|COOH|Ph|H
+C209,209,"(R)-(+)-Glyceraldehyde",R,"Carbohydrate Reference",OH|CHO|CH2OH|H
+C210,210,"(S)-(−)-Glyceraldehyde",S,"Carbohydrate Reference",OH|CHO|CH2OH|H
+C211,211,"D-Xylose",R,"Plant Biomass",OH|CHO|CH2OH|H
+C212,212,"D-Lyxose",S,"Carbohydrate Chemistry",OH|CHO|CH2OH|H
+C213,213,"L-Rhamnose",S,"Plant Glycosides",OH|CHO|CH2OH|H
+C214,214,"D-Sorbitol",R,"Food / Sweetener",OH|CH2OH|C|H
+C215,215,"D-Mannitol",R,"Medicine / Food",OH|CH2OH|C|H
+C216,216,"(+)-α-Pinene",R,"Forestry / Fragrance",CCH|C|CH3|H
+C217,217,"(−)-β-Pinene",S,"Forestry / Fragrance",CCH|C|CH3|H
+C218,218,"(+)-Borneol",R,"Botanical Aromatics",OH|C|CH3|H
+C219,219,"(−)-Fenchone",R,"Culinary Herbs",CHO|C|CH3|H
+C220,220,"(+)-Pulegone",R,"Botanical Terpenes",CHO|C|CH3|H
+C221,221,"(R)-γ-Decalactone",R,"Food Flavour",OH|COOH|C|H
+C222,222,"(S)-2-Octanol",S,"Chiral Solvents",OH|C|CH3|H
+C223,223,"(R)-3-Methylhexane",R,"Alkane Chirality",C|Et|CH3|H
+C224,224,"(S)-3-Methylhexane",S,"Alkane Chirality",C|Et|CH3|H
+C225,225,"(R)-[1-²H]-Ethanol",R,"Isotope Stereochemistry",OH|CH3|D|H
+C226,226,"(S)-[1-²H]-Ethanol",S,"Isotope Stereochemistry",OH|CH3|D|H
+C227,227,"(R)-1;2-Propanediol",R,"Green Chemistry",OH|CH2OH|CH3|H
+C228,228,"(S)-1;2-Propanediol",S,"Green Chemistry",OH|CH2OH|CH3|H
+C229,229,"L-Serine",S,"Biochemistry",NH2|COOH|CH2OH|H
+C230,230,"L-Aspartic Acid",S,"Biochemistry",NH2|COOH|C|H
+C231,231,"D-Asparagine",R,"Taste Chirality",NH2|COOH|C|H
+C232,232,"(R)-α-Terpineol",R,"Fragrance",OH|C|CH3|H
+C233,233,"(S)-α-Terpineol",S,"Fragrance",OH|C|CH3|H
+C234,234,"(R)-Nootkatone",R,"Citrus Flavour",CHO|C|CH3|H
+C235,235,"(+)-cis-Rose Oxide",S,"Perfumery",OCH3|C|CH3|H
+C236,236,"(R)-α-Lipoic Acid",R,"Mitochondrial Cofactor",CH2SH|C|COOH|H
+C237,237,"(R)-2-Methylbutanoic Acid",R,"Food Flavour",COOH|Et|CH3|H
+C238,238,"(S)-2-Methylbutanoic Acid",S,"Food Flavour",COOH|Et|CH3|H
+C239,239,"(S)-2-Methyl-1-butanol",S,"Fermentation",CH2OH|Et|CH3|H
+C240,240,"(R)-1-Octen-3-ol",R,"Mushroom Flavour",OH|CCH|C|H
+C241,241,"(S)-Methyl 2-methylbutanoate",S,"Fruit Aroma",COOH|Et|CH3|H
+C242,242,"(R)-Massoia Lactone",R,"Food Flavour",OH|COOH|C|H
+C243,243,"(+)-Fructose-1;6-bisphosphate",S,"Glycolysis",OH|CHO|CH2OH|H
+C244,244,"(R)-Shikimic Acid",R,"Plant Biochemistry",OH|COOH|C|H
+C245,245,"(−)-Quinic Acid",R,"Coffee Chemistry",OH|COOH|C|H
+C246,246,"(S)-Propranolol-diol Motif",S,"Chiral Building Block",OH|OCH3|CH2OH|H
+C247,247,"(R)-Epichlorohydrin",R,"Chiral Pool",Cl|OH|CH2OH|H
+C248,248,"(S)-Glycidol",S,"Asymmetric Epoxidation",OH|CH2OH|C|H
+C249,249,"(R)-3-Hydroxybutyrate",R,"Metabolism / Bioplastics",OH|C|CH3|H
+C250,250,"L-(+)-Citrulline",S,"Watermelon / Urea Cycle",NH2|COOH|C|H
+C251,251,"L-Theanine",S,"Green Tea Chemistry",NH2|COOH|C|H
+C252,252,"D-Glucosamine",R,"Structural Biopolymers",OH|NH2|CH2OH|H
+C253,253,"L-Fucose (6-Deoxy-L-Gal)",S,"Glycobiology",OH|CHO|CH3|H
+C254,254,"(R)-Sulforaphane",R,"Sulfur Chirality",SH|OH|C|H
+C255,255,"(S)-BINOL",S,"Axial Chirality",OH|Ph|C|H
+C256,256,"(R)-Camphorsulfonic Acid",R,"Optical Resolution",CH2SH|CHO|C|H

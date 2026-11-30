@@ -1,0 +1,13 @@
+[project]
+name = "chiral-mirror"
+live_dir = "live"
+
+[audio]
+# polyitch -opus encodes Vorbis .ogg (for itch & FULL zips) and .opus (for Electron desktop EXE)
+music_dirs = ["live/assets/music"]
+exclude_exts = [".mid"]
+
+[budget]
+itch_file_cap = 1000
+itch_size_mb = 500
+full_bundle = []

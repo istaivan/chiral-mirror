@@ -1,0 +1,11 @@
+#pragma once
+#include "CoreMinimal.h"
+#include "NativeGameplayTags.h"
+
+UE_DECLARE_GAMEPLAY_TAG_EXTERN(TAG_Chiral_Mode_Tetrahedral);
+UE_DECLARE_GAMEPLAY_TAG_EXTERN(TAG_Chiral_Mode_AlkeneEZ);
+UE_DECLARE_GAMEPLAY_TAG_EXTERN(TAG_Chiral_Mode_SquarePlanar);
+UE_DECLARE_GAMEPLAY_TAG_EXTERN(TAG_Chiral_Mode_DualCenter);
+UE_DECLARE_GAMEPLAY_TAG_EXTERN(TAG_Chiral_Mode_ConformerChair);
+UE_DECLARE_GAMEPLAY_TAG_EXTERN(TAG_Chiral_Gate_SN2Walden);
+UE_DECLARE_GAMEPLAY_TAG_EXTERN(TAG_Chiral_Gate_Polarimeter);

@@ -1,0 +1,19 @@
+{
+  "version": "3.02",
+  "titleAtSec": 230.8,
+  "phaseMarks": {
+    "act1_cip": 0,
+    "act2_ph": 26,
+    "act4_cisplatin": 52,
+    "act5_alkene": 78,
+    "act5_chair": 104,
+    "act6_meso": 130,
+    "act7_ruthenium": 156,
+    "endless": 182,
+    "archive": 208,
+    "title_screen": 228,
+    "title": 230,
+    "briefing_deck": 258,
+    "hall_finale": 280
+  }
+}

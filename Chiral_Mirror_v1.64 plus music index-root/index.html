@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <!-- ── Mobile-first viewport ─────────────────────────────────────────── -->
+    <!-- width=device-width prevents desktop-zoom scaling on iOS/Android.    -->
+    <!-- viewport-fit=cover fills the safe-area on notched phones.           -->
+    <!-- maximum-scale=1 / user-scalable=no stop pinch-zoom hijacking input. -->
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0, maximum-scale=1.0,
+                   minimum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+
+    <!-- Prevents iOS Safari from treating phone numbers as links -->
+    <meta name="format-detection" content="telephone=no" />
+
+    <!-- Full-screen PWA hints (iOS + Android Chrome) -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Chiral Mirror" />
+
+    <!-- Theme colour (Android Chrome toolbar) -->
+    <meta name="theme-color" content="#020710" />
+
+    <title>Chiral Mirror — Noether's Invariants</title>
+
+    <!-- Fonts (standard CDN, no Rosebud dependency) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Rajdhani:wght@300;400;600&family=Press+Start+2P&display=swap"
+          rel="stylesheet" />
+
+    <!-- Phaser + Tone via standard ESM CDN -->
+    <script type="importmap">
+      {
+        "imports": {
+          "phaser": "https://esm.sh/phaser@3.70.0",
+          "tone":   "https://esm.sh/tone@14.7.77"
+        }
+      }
+    </script>
+
+    <style>
+      /* ── Reset ────────────────────────────────────────────────────────── */
+      *, *::before, *::after { box-sizing: border-box; }
+      html, body {
+        margin: 0; padding: 0;
+        width: 100%; height: 100%;
+        overflow: hidden;
+        background: #020710;
+        /* Prevent rubber-band scroll on iOS */
+        overscroll-behavior: none;
+      }
+
+      /* ── Canvas (Phaser output) ─────────────────────────────────────── */
+      canvas {
+        display: block;
+        /* Prevent callout / context menus on long-press (iOS) */
+        -webkit-touch-callout: none;
+        /* Prevent text selection during drag */
+        -webkit-user-select: none;
+        user-select: none;
+        /* Let Phaser handle all pointer events; stop browser panning */
+        touch-action: none;
+      }
+
+      /* ── Loading screen shown before Phaser boots ────────────────────── */
+      #game-loading {
+        position: fixed; inset: 0;
+        display: flex; align-items: center; justify-content: center;
+        flex-direction: column; gap: 18px;
+        background: #020710;
+        color: #00e5ff;
+        font-family: 'Space Mono', monospace;
+        font-size: clamp(10px, 2.5vw, 14px);
+        letter-spacing: 0.25em;
+        z-index: 9999;
+        transition: opacity 0.5s ease;
+      }
+      #game-loading.hidden { opacity: 0; pointer-events: none; }
+
+      #game-loading-bar-wrap {
+        width: min(420px, 80vw);
+        height: 6px;
+        background: #0a1628;
+        border-radius: 3px;
+        overflow: hidden;
+      }
+      #game-loading-bar {
+        height: 100%;
+        width: 0%;
+        background: #00e5ff;
+        border-radius: 3px;
+        transition: width 0.15s linear;
+      }
+
+      /* ── Safe-area padding for notched phones (iPhone X+, Android fold) */
+      body {
+        padding-top:    env(safe-area-inset-top,    0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+        padding-left:   env(safe-area-inset-left,   0px);
+        padding-right:  env(safe-area-inset-right,  0px);
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Lightweight pre-Phaser loading screen (replaced once Phaser boots) -->
+    <div id="game-loading" role="status" aria-live="polite">
+      <span>CHIRAL MIRROR</span>
+      <div id="game-loading-bar-wrap">
+        <div id="game-loading-bar"></div>
+      </div>
+      <span style="color:#4a6a7a;font-size:0.75em">LOADING EXPERIMENT…</span>
+    </div>
+
+    <script type="module" src="main.js"></script>
+
+    <script>
+      // Animate the pre-boot bar so it doesn't look frozen
+      // Phaser's own BootScene will render its own progress bar once loaded.
+      (function () {
+        const bar = document.getElementById('game-loading-bar');
+        const overlay = document.getElementById('game-loading');
+        if (!bar || !overlay) return;
+
+        let pct = 0;
+        const tick = setInterval(() => {
+          pct = Math.min(pct + (Math.random() * 4 + 1), 90);
+          bar.style.width = pct + '%';
+        }, 80);
+
+        // Hide once the page's module (main.js) has fully executed
+        window.addEventListener('chiralMirrorBooted', () => {
+          clearInterval(tick);
+          bar.style.width = '100%';
+          setTimeout(() => overlay.classList.add('hidden'), 300);
+          setTimeout(() => overlay.remove(), 900);
+        }, { once: true });
+      })();
+
+      // Prevent context menu on long-press across the whole document
+      document.addEventListener('contextmenu', e => e.preventDefault());
+    </script>
+  </body>
+</html>

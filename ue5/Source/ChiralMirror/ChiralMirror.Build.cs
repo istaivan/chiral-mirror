@@ -1,0 +1,28 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+
+using UnrealBuildTool;
+
+public class ChiralMirror : ModuleRules
+{
+	public ChiralMirror(ReadOnlyTargetRules Target) : base(Target)
+	{
+		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
+
+		// [v3.00] single-source chiral_kernel.c + Niagara/GAS/EnhancedInput dual-path
+		CStandard = CStandardVersion.C99;
+		CppStandard = CppStandardVersion.Cpp20;
+		PublicDependencyModuleNames.AddRange(new string[] { "Niagara", "EnhancedInput", "GameplayTags", "GameplayAbilities" });
+	
+		PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "EnhancedInput" });
+
+		PrivateDependencyModuleNames.AddRange(new string[] {  });
+
+		// Uncomment if you are using Slate UI
+		// PrivateDependencyModuleNames.AddRange(new string[] { "Slate", "SlateCore" });
+		
+		// Uncomment if you are using online features
+		// PrivateDependencyModuleNames.Add("OnlineSubsystem");
+
+		// To include OnlineSubsystemSteam, add it to the plugins section in your uproject file with the Enabled attribute set to true
+	}
+}

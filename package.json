@@ -1,0 +1,55 @@
+{
+  "name": "chiral-mirror",
+  "version": "3.2.0",
+  "description": "Chiral Mirror: Noether's Logic — real 3D stereochemistry, CIP chirality, E/Z alkenes, square-planar coordination, diastereomers & meso polarimetry.",
+  "author": "Douglas P. Stoothoff",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "desktop/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable",
+    "dist:dir": "electron-builder --win dir",
+    "lines": "python tools/linecount.py --write",
+    "zip": "python tools/package_zips.py"
+  },
+  "build": {
+    "appId": "com.stoothoff.chiralmirror",
+    "productName": "Chiral Mirror",
+    "copyright": "Copyright © 2026 Douglas P. Stoothoff",
+    "files": [
+      "desktop/**",
+      "live/**",
+      "!live/assets/music/**/*.mp3",
+      "!live/assets/music/**/*.ogg",
+      "!live/assets/music/**/*.wav",
+      "!live/assets/music/**/*.flac",
+      "!live/polyasset/ornaments/**/*.mp3",
+      "!live/polyasset/ornaments/**/*.ogg",
+      "!live/polyasset/ornaments/**/*.wav"
+    ],
+    "directories": {
+      "output": "dist-desktop"
+    },
+    "win": {
+      "target": [
+        "portable",
+        "dir"
+      ],
+      "icon": "desktop/icon.ico",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "portable": {
+      "artifactName": "ChiralMirror-v${version}-win64.exe"
+    },
+    "asarUnpack": [
+      "**/*.opus",
+      "**/*.mid",
+      "**/*.wasm"
+    ]
+  },
+  "devDependencies": {
+    "electron": "^43.2.0",
+    "electron-builder": "^26.15.3"
+  }
+}

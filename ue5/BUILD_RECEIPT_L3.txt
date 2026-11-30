@@ -1,0 +1,7 @@
+﻿L3
+module=ChiralMirror
+dll=D:\Dps phaser projects\Chiral Mirror latest-ver-only\ue5\Binaries\Win64\UnrealEditor-ChiralMirror.dll
+built=2026-11-26 12:25:10Z
+engine=C:\Program Files\Epic Games\UE_5.8
+config=Development
+platform=Win64

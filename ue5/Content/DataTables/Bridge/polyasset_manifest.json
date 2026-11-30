@@ -1,0 +1,465 @@
+{
+  "format": "polyasset-bridge",
+  "version": 1,
+  "written": "2026-11-26T20:17:21.754508+00:00",
+  "philosophy": "web primary \u00b7 UE5 parallel \u00b7 Electron later (same live/)",
+  "project": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only",
+  "web": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\live",
+  "ue5": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5",
+  "electron": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\desktop",
+  "staging": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset",
+  "note": "CONTENT tables stay with export_bridge.mjs / Bridge CSVs. This file is ART/AUDIO only. Stable IDs (pa_*). Electron must point at the same live/ itch already hosts.",
+  "entries": [
+    {
+      "id": "pa_still_lock-receptor",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\live\\assets\\lock-receptor.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_lock-receptor.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_lock-receptor.png",
+      "w": 684,
+      "h": 740
+    },
+    {
+      "id": "pa_still_menu-background",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\live\\assets\\menu-background.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_menu-background.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_menu-background.png",
+      "w": 1344,
+      "h": 768
+    },
+    {
+      "id": "pa_still_molecule-l",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\live\\assets\\molecule-l.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_molecule-l.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_molecule-l.png",
+      "w": 543,
+      "h": 515
+    },
+    {
+      "id": "pa_still_molecule-r",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\live\\assets\\molecule-r.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_molecule-r.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_molecule-r.png",
+      "w": 539,
+      "h": 548
+    },
+    {
+      "id": "pa_still_particle-trail",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\live\\assets\\particle-trail.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_particle-trail.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_particle-trail.png",
+      "w": 599,
+      "h": 427
+    },
+    {
+      "id": "pa_still_jam_ledger_300",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\live\\polyasset\\invented\\jam_ledger_300.png",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_jam_ledger_300.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_jam_ledger_300.png",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "id": "pa_still_jam_rune_300",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\live\\polyasset\\invented\\jam_rune_300.doi",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_jam_rune_300.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_jam_rune_300.png",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "id": "pa_still_jam_rune_300",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\live\\polyasset\\invented\\jam_rune_300.png",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_jam_rune_300.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_jam_rune_300.png",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "id": "pa_still_jam_plasma_300",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\live\\polyasset\\invented\\jam_plasma_300.doi",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_jam_plasma_300.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_jam_plasma_300.png",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "id": "pa_still_jam_plasma_300",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\live\\polyasset\\invented\\jam_plasma_300.png",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_jam_plasma_300.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_jam_plasma_300.png",
+      "w": 128,
+      "h": 128
+    },
+    {
+      "id": "pa_still_icon",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\desktop\\icon.png",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_icon.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_icon.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": "pa_still_lock-receptor",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\Chiral_Mirror_v1.64 plus music index-root\\assets\\lock-receptor.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_lock-receptor.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_lock-receptor.png",
+      "w": 684,
+      "h": 740
+    },
+    {
+      "id": "pa_still_menu-background",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\Chiral_Mirror_v1.64 plus music index-root\\assets\\menu-background.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_menu-background.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_menu-background.png",
+      "w": 1344,
+      "h": 768
+    },
+    {
+      "id": "pa_still_molecule-l",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\Chiral_Mirror_v1.64 plus music index-root\\assets\\molecule-l.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_molecule-l.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_molecule-l.png",
+      "w": 543,
+      "h": 515
+    },
+    {
+      "id": "pa_still_molecule-r",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\Chiral_Mirror_v1.64 plus music index-root\\assets\\molecule-r.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_molecule-r.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_molecule-r.png",
+      "w": 539,
+      "h": 548
+    },
+    {
+      "id": "pa_still_particle-trail",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\Chiral_Mirror_v1.64 plus music index-root\\assets\\particle-trail.webp",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_particle-trail.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_particle-trail.png",
+      "w": 599,
+      "h": 427
+    },
+    {
+      "id": "pa_still_ChiralMirror_Title_v1_64_-_ItchSize_630_x_500",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_Title v1.64 - ItchSize 630 x 500.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_Title_v1_64_-_ItchSize_630_x_500.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_Title_v1_64_-_ItchSize_630_x_500.png",
+      "w": 630,
+      "h": 500
+    },
+    {
+      "id": "pa_still_ChiralMirror_Title_v1_64_-_GameJolt_1280_x_720",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_Title v1.64 - GameJolt 1280 x 720.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_Title_v1_64_-_GameJolt_1280_x_720.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_Title_v1_64_-_GameJolt_1280_x_720.png",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "id": "pa_still_ChiralMirror_Header_v1_64_-_GameJolt_2000_x_500",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_Header v1.64 - GameJolt 2000 x 500.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_Header_v1_64_-_GameJolt_2000_x_500.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_Header_v1_64_-_GameJolt_2000_x_500.png",
+      "w": 2000,
+      "h": 500
+    },
+    {
+      "id": "pa_still_ChiralMirror_Banner_v1_64_-_Itch_960_x_300",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_Banner v1.64 - Itch 960 x 300.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_Banner_v1_64_-_Itch_960_x_300.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_Banner_v1_64_-_Itch_960_x_300.png",
+      "w": 960,
+      "h": 300
+    },
+    {
+      "id": "pa_still_ChiralMirror_Embed_v1_64_-_Itch_640_x_360",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_Embed v1.64 - Itch 640 x 360.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_Embed_v1_64_-_Itch_640_x_360.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_Embed_v1_64_-_Itch_640_x_360.png",
+      "w": 640,
+      "h": 360
+    },
+    {
+      "id": "pa_still_ChiralMirror_v1_64_Promo01_Moment01_-_Y8_1920_x_",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_v1.64_Promo01_Moment01 - Y8 1920 x 1080.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_v1_64_Promo01_Moment01_-_Y8_1920_x_.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_v1_64_Promo01_Moment01_-_Y8_1920_x_.png",
+      "w": 1920,
+      "h": 1080
+    },
+    {
+      "id": "pa_still_ChiralMirror_v1_64_Promo02_Moment02_-_Y8_1920_x_",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_v1.64_Promo02_Moment02 - Y8 1920 x 1080.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_v1_64_Promo02_Moment02_-_Y8_1920_x_.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_v1_64_Promo02_Moment02_-_Y8_1920_x_.png",
+      "w": 1920,
+      "h": 1080
+    },
+    {
+      "id": "pa_still_ChiralMirror_v1_64_Promo03_Moment03_-_Y8_1920_x_",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_v1.64_Promo03_Moment03 - Y8 1920 x 1080.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_v1_64_Promo03_Moment03_-_Y8_1920_x_.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_v1_64_Promo03_Moment03_-_Y8_1920_x_.png",
+      "w": 1920,
+      "h": 1080
+    },
+    {
+      "id": "pa_still_ChiralMirror_v1_64_Promo04_Moment04_-_Y8_1080_x_",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_v1.64_Promo04_Moment04 - Y8 1080 x 1920.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_v1_64_Promo04_Moment04_-_Y8_1080_x_.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_v1_64_Promo04_Moment04_-_Y8_1080_x_.png",
+      "w": 1080,
+      "h": 1920
+    },
+    {
+      "id": "pa_still_ChiralMirror_v1_64_Promo05_Moment05_-_Y8_1080_x_",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_v1.64_Promo05_Moment05 - Y8 1080 x 1920.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_v1_64_Promo05_Moment05_-_Y8_1080_x_.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_v1_64_Promo05_Moment05_-_Y8_1080_x_.png",
+      "w": 1080,
+      "h": 1920
+    },
+    {
+      "id": "pa_still_ChiralMirror_v1_64_Promo06_Moment06_-_Y8_1080_x_",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_v1.64_Promo06_Moment06 - Y8 1080 x 1920.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_v1_64_Promo06_Moment06_-_Y8_1080_x_.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_v1_64_Promo06_Moment06_-_Y8_1080_x_.png",
+      "w": 1080,
+      "h": 1920
+    },
+    {
+      "id": "pa_still_ChiralMirror_v1_64_Promo07_Moment07_-_Y8_760_x_5",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_v1.64_Promo07_Moment07 - Y8 760 x 570.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_v1_64_Promo07_Moment07_-_Y8_760_x_5.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_v1_64_Promo07_Moment07_-_Y8_760_x_5.png",
+      "w": 760,
+      "h": 570
+    },
+    {
+      "id": "pa_still_ChiralMirror_v1_64_Promo08_Moment08_-_Y8_760_x_5",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_v1.64_Promo08_Moment08 - Y8 760 x 570.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_v1_64_Promo08_Moment08_-_Y8_760_x_5.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_v1_64_Promo08_Moment08_-_Y8_760_x_5.png",
+      "w": 760,
+      "h": 570
+    },
+    {
+      "id": "pa_still_ChiralMirror_v1_64_Promo09_Moment09_-_Y8_760_x_5",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_v1.64_Promo09_Moment09 - Y8 760 x 570.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_v1_64_Promo09_Moment09_-_Y8_760_x_5.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_v1_64_Promo09_Moment09_-_Y8_760_x_5.png",
+      "w": 760,
+      "h": 570
+    },
+    {
+      "id": "pa_still_ChiralMirror_v1_64_Play01_Moment01_-_Y8_1280_x_7",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_v1.64_Play01_Moment01 - Y8 1280 x 720.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_v1_64_Play01_Moment01_-_Y8_1280_x_7.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_v1_64_Play01_Moment01_-_Y8_1280_x_7.png",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "id": "pa_still_ChiralMirror_v1_64_Play01_Moment01_-_Y8_760_x_57",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_v1.64_Play01_Moment01 - Y8 760 x 570.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_v1_64_Play01_Moment01_-_Y8_760_x_57.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_v1_64_Play01_Moment01_-_Y8_760_x_57.png",
+      "w": 760,
+      "h": 570
+    },
+    {
+      "id": "pa_still_ChiralMirror_v1_64_Play02_Moment03_-_Y8_1280_x_7",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_v1.64_Play02_Moment03 - Y8 1280 x 720.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_v1_64_Play02_Moment03_-_Y8_1280_x_7.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_v1_64_Play02_Moment03_-_Y8_1280_x_7.png",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "id": "pa_still_ChiralMirror_v1_64_Play02_Moment03_-_Y8_760_x_57",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_v1.64_Play02_Moment03 - Y8 760 x 570.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_v1_64_Play02_Moment03_-_Y8_760_x_57.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_v1_64_Play02_Moment03_-_Y8_760_x_57.png",
+      "w": 760,
+      "h": 570
+    },
+    {
+      "id": "pa_still_ChiralMirror_v1_64_Play03_Moment05_-_Y8_1280_x_7",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_v1.64_Play03_Moment05 - Y8 1280 x 720.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_v1_64_Play03_Moment05_-_Y8_1280_x_7.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_v1_64_Play03_Moment05_-_Y8_1280_x_7.png",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "id": "pa_still_ChiralMirror_v1_64_Play03_Moment05_-_Y8_760_x_57",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_v1.64_Play03_Moment05 - Y8 760 x 570.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_v1_64_Play03_Moment05_-_Y8_760_x_57.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_v1_64_Play03_Moment05_-_Y8_760_x_57.png",
+      "w": 760,
+      "h": 570
+    },
+    {
+      "id": "pa_still_ChiralMirror_v1_64_Play04_Moment07_-_Y8_1280_x_7",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_v1.64_Play04_Moment07 - Y8 1280 x 720.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_v1_64_Play04_Moment07_-_Y8_1280_x_7.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_v1_64_Play04_Moment07_-_Y8_1280_x_7.png",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "id": "pa_still_ChiralMirror_v1_64_Play04_Moment07_-_Y8_760_x_57",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_v1.64_Play04_Moment07 - Y8 760 x 570.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_v1_64_Play04_Moment07_-_Y8_760_x_57.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_v1_64_Play04_Moment07_-_Y8_760_x_57.png",
+      "w": 760,
+      "h": 570
+    },
+    {
+      "id": "pa_still_ChiralMirror_v1_64_Play05_Moment09_-_Y8_1280_x_7",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_v1.64_Play05_Moment09 - Y8 1280 x 720.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_v1_64_Play05_Moment09_-_Y8_1280_x_7.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_v1_64_Play05_Moment09_-_Y8_1280_x_7.png",
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "id": "pa_still_ChiralMirror_v1_64_Play05_Moment09_-_Y8_760_x_57",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\promo\\v1.64\\ChiralMirror_v1.64_Play05_Moment09 - Y8 760 x 570.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Art\\pa_still_ChiralMirror_v1_64_Play05_Moment09_-_Y8_760_x_57.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ChiralMirror_v1_64_Play05_Moment09_-_Y8_760_x_57.png",
+      "w": 760,
+      "h": 570
+    },
+    {
+      "id": "pa_sound_jam_hoof_300",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\live\\polyasset\\invented\\jam_hoof_300.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Audio\\pa_sound_jam_hoof_300.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_jam_hoof_300.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_jam_tick_300",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\live\\polyasset\\invented\\jam_tick_300.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Audio\\pa_sound_jam_tick_300.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_jam_tick_300.wav",
+      "rate": 22050,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_soundtrack_mix",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\_out\\storeart-v1_64-1795424743859\\soundtrack_mix.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Audio\\pa_sound_soundtrack_mix.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_soundtrack_mix.wav",
+      "rate": 48000,
+      "ch": 2
+    },
+    {
+      "id": "pa_sound_hi-entry-bgm",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\Chiral_Mirror_v1.64 plus music index-root\\assets\\hi-entry-bgm.mp3",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Audio\\pa_sound_hi-entry-bgm.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_hi-entry-bgm.wav",
+      "rate": 44100,
+      "ch": 2
+    },
+    {
+      "id": "pa_sound_hiscorebgm",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\Chiral_Mirror_v1.64 plus music index-root\\assets\\hiscorebgm.mp3",
+      "web_twin": "D:\\DPS Phaser Projects\\Chiral Mirror latest-ver-only\\ue5\\Content\\DataTables\\ImportStaging\\Polyasset\\Audio\\pa_sound_hiscorebgm.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_hiscorebgm.wav",
+      "rate": 44100,
+      "ch": 2
+    }
+  ],
+  "errors": []
+}

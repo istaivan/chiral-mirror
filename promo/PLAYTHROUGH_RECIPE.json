@@ -1,0 +1,35 @@
+{
+  "gameTitle": "Chiral Mirror: Noether's Logic",
+  "slug": "ChiralMirror",
+  "version": "3.02",
+  "utilityVersion": "0.20",
+  "engine": "Phaser 3 (Offline Vendor) + Single-Source C99/WASM + UE 5.8 L3 Real-Chemistry Kernel",
+  "liveDir": "live",
+  "entry": "live/index.html",
+  "musicHud": {
+    "selectors": ["#musicDisplay"],
+    "manager": "window.CHIRALGAME.musicManager",
+    "trackCount": 39,
+    "tracksPerVideo": 12
+  },
+  "controls": {
+    "puzzle": "Drag / Arrows / WASD 3D SO(3) rotation · Q invert/flip/ring-flip · Z step pH Buffer / Metal Redox · TAB switch C2↔C3 · I toggle CIP 1→2→3→4 ring · SPACE send beamline · H Lab Notebook · C Scientist Codex · P Pause · ESC End Run -> Initials -> Hall · [ / M / ] Music",
+    "splash": "← / → / SPACE / clickable dots (12 pages) · ESC return to Title"
+  },
+  "durationSecs": 300,
+  "fps": 30,
+  "waypoints": [
+    "wp01_act1_3d_cip_cysteine (26s)",
+    "wp02_act2_ph_zwitterion_hplc (26s)",
+    "wp03_act4_cisplatin_square_planar (26s)",
+    "wp04_act5_alkene_ez_geometry (26s)",
+    "wp05_act5_barton_chair_flip (26s)",
+    "wp06_act6_dual_center_meso_polarimeter (28s)",
+    "wp07_act7_sphere2_ruthenium_clock (28s)",
+    "wp08_endless_256_streak (28s)",
+    "wp09_7act_archive_grid (22s)",
+    "wp10_title_3d_mirror_save_register (22s)",
+    "wp11_12page_briefing_deck (22s)",
+    "wp12_initials_hall_finale (20s)"
+  ]
+}
